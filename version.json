@@ -1,7 +1,7 @@
 {
-  "version": "1.1.4",
-  "fileName": "teamcistools-1.1.4.jar",
-  "downloadUrl": "https://github.com/dev-levlev/teamcistools-releases/releases/download/v1.1.4/teamcistools-1.1.4.jar",
-  "sha256": "47f47a9c14e8b7e97e90a1ff965f9fa9411b860047087017675c7ddff09064cc",
+  "version": "1.1.5",
+  "fileName": "teamcistools-1.1.5.jar",
+  "downloadUrl": "https://github.com/dev-levlev/teamcistools-releases/releases/download/v1.1.5/teamcistools-1.1.5.jar",
+  "sha256": "d6c04070f6d9c8be0d9924eeb15c07434b61c17a9dab736142e98d4522ca0877",
   "changelog": "update"
 }
